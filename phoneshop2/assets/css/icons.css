@@ -1,0 +1,59 @@
+/* Simple emoji-based icon replacements — no internet needed */
+.fa-mobile-screen-button::before { content: "📱"; font-style:normal; }
+.fa-shield-halved::before        { content: "🛡️"; font-style:normal; }
+.fa-truck-fast::before           { content: "🚚"; font-style:normal; }
+.fa-rotate-left::before          { content: "↩️"; font-style:normal; }
+.fa-headset::before              { content: "🎧"; font-style:normal; }
+.fa-star::before                 { content: "⭐"; font-style:normal; }
+.fa-users::before                { content: "👥"; font-style:normal; }
+.fa-envelope::before             { content: "✉️"; font-style:normal; }
+.fa-cart-shopping::before        { content: "🛒"; font-style:normal; }
+.fa-arrow-right::before          { content: "→"; font-style:normal; }
+.fa-fire::before                 { content: "🔥"; font-style:normal; }
+.fa-search::before               { content: "🔍"; font-style:normal; }
+.fa-box::before                  { content: "📦"; font-style:normal; }
+.fa-wrench::before               { content: "🔧"; font-style:normal; }
+.fa-xmark::before                { content: "✕"; font-style:normal; }
+.fa-tag::before                  { content: "🏷️"; font-style:normal; }
+.fa-ban::before                  { content: "🚫"; font-style:normal; }
+.fa-box-open::before             { content: "📭"; font-style:normal; }
+.fa-location-dot::before         { content: "📍"; font-style:normal; }
+.fa-phone::before                { content: "📞"; font-style:normal; }
+.fa-calendar-check::before       { content: "📅"; font-style:normal; }
+.fa-paper-plane::before          { content: "📤"; font-style:normal; }
+.fa-circle-check::before         { content: "✅"; font-style:normal; }
+.fa-circle-exclamation::before   { content: "⚠️"; font-style:normal; }
+.fa-gauge::before                { content: "📊"; font-style:normal; }
+.fa-plus::before                 { content: "+"; font-style:normal; }
+.fa-bag-shopping::before         { content: "🛍️"; font-style:normal; }
+.fa-right-to-bracket::before     { content: "🔐"; font-style:normal; }
+.fa-right-from-bracket::before   { content: "🚪"; font-style:normal; }
+.fa-store::before                { content: "🏪"; font-style:normal; }
+.fa-user::before                 { content: "👤"; font-style:normal; }
+.fa-lock::before                 { content: "🔒"; font-style:normal; }
+.fa-pen::before                  { content: "✏️"; font-style:normal; }
+.fa-trash::before                { content: "🗑️"; font-style:normal; }
+.fa-power-off::before            { content: "⏻"; font-style:normal; }
+.fa-eye::before                  { content: "👁️"; font-style:normal; }
+.fa-inbox::before                { content: "📥"; font-style:normal; }
+.fa-reply::before                { content: "↩"; font-style:normal; }
+.fa-triangle-exclamation::before { content: "⚠️"; font-style:normal; }
+.fa-clock::before                { content: "⏰"; font-style:normal; }
+.fa-check::before                { content: "✓"; font-style:normal; }
+.fa-arrow-left::before           { content: "←"; font-style:normal; }
+.fa-save::before                 { content: "💾"; font-style:normal; }
+.fa-calendar-check::before       { content: "📅"; font-style:normal; }
+.fa-chart-line::before           { content: "📈"; font-style:normal; }
+.fa-qrcode::before               { content: "⬛"; font-style:normal; }
+
+/* FontAwesome brands */
+.fa-facebook::before  { content: "f"; font-weight:900; }
+.fa-whatsapp::before  { content: "w"; font-weight:900; }
+.fa-instagram::before { content: "i"; font-weight:900; }
+
+/* Base FA sizing */
+.fa-solid,.fa-brands,.fab { font-style:normal; }
+.fa-2x { font-size:1.8em; }
+.fa-3x { font-size:2.5em; }
+.fa-4x { font-size:3em; }
+.fa-lg  { font-size:1.2em; }
